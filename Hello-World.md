@@ -1,6 +1,6 @@
 ##Node.js で Hello World を動かす
 
-に書いてあるとおり
+http://nodejs.org/ に書いてあるとおり
 
 
 ```
