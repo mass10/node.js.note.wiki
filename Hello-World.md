@@ -2,7 +2,7 @@
 
 http://nodejs.org/ に書いてあるとおり
 
-※netfilter によって80番がブロックされていないことを確認しておく
+※「netfilter によって80番がブロックされていないこと」を確認しておく
 
 ```
 # vi example.js
